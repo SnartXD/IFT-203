@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kumo Crumbs - Inquiries and Appointments</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+	<a href="index.html" class="logo">Kumo Crumbs</a>
+	<ul class="nav-links" id="navLinks">
+		<li><a href="index.html">Home</a></li>
+		<li><a href="products.html">Products</a></li>
+		<li><a href="trustees.html">Lead Baker</a></li>
+		<li><a href="events.html">Events</a></li>
+		<li><a href="contact.html">Inquiries</a></li>
+	</ul>
+	<button class="hamburger" onclick="toggleMenu()">Menu</button>
+</div>
+
+<marquee scrollamount="5">Weekend Bake Sale - 14th September &nbsp;&nbsp;|&nbsp;&nbsp; New Cloud Cheesecake Flavours Just Dropped &nbsp;&nbsp;|&nbsp;&nbsp; DM to Preorder Your Box</marquee>
+
+<div class="section">
+	<h2 class="section-title">Inquiries and Appointments</h2>
+	<p class="section-sub">Want to place an order or ask about a custom cake? Fill in the form below, or reach out on socials.</p>
+
+	<div class="contact-area">
+		<form id="inquiryForm" onsubmit="return validateForm()">
+			<label for="fullName">Full Name</label>
+			<input type="text" id="fullName" placeholder="e.g. Ada Okafor">
+
+			<label for="email">Email Address</label>
+			<input type="email" id="email" placeholder="e.g. ada@email.com">
+
+			<label for="phone">Phone Number</label>
+			<input type="tel" id="phone" placeholder="e.g. 0803 123 4567">
+
+			<label for="apptDate">Preferred Pickup / Delivery Date</label>
+			<input type="date" id="apptDate">
+
+			<label for="reason">Reason for Inquiry</label>
+			<select id="reason">
+				<option value="order">Place an Order</option>
+				<option value="custom-cake">Custom Cake Request</option>
+				<option value="collab">Collab / Feature</option>
+				<option value="general">General Inquiry</option>
+			</select>
+
+			<label for="message">Message</label>
+			<textarea id="message" rows="4" placeholder="Tell us what you'd like to order..."></textarea>
+
+			<br><br>
+			<button type="submit" class="btn">Submit Inquiry</button>
+			<div id="formMsg"></div>
+		</form>
+
+		<div class="info">
+			<h3>Find Us Online</h3>
+			<p>Kumo Crumbs doesn't have a storefront yet - everything's ordered and arranged through socials and this form.</p>
+			<a class="social-link" href="https://instagram.com/kcrumbsng" target="_blank">Instagram: @kcrumbsng</a>
+			<a class="social-link" href="https://www.tiktok.com/@kcrumbsng" target="_blank">TikTok: @kcrumbsng</a>
+		</div>
+	</div>
+</div>
+
+<footer>
+	<a href="index.html">Home</a>
+	<a href="products.html">Products</a>
+	<a href="trustees.html">Lead Baker</a>
+	<a href="events.html">Events</a>
+	<a href="contact.html">Inquiries</a>
+	<a href="dom-structure.html">Site Structure</a>
+	<p>&copy; <span id="year"></span> Kumo Crumbs. Marvellous king.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

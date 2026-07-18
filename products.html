@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kumo Crumbs - Products</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+	<a href="index.html" class="logo">Kumo Crumbs</a>
+	<ul class="nav-links" id="navLinks">
+		<li><a href="index.html">Home</a></li>
+		<li><a href="products.html">Products</a></li>
+		<li><a href="trustees.html">Lead Baker</a></li>
+		<li><a href="events.html">Events</a></li>
+		<li><a href="contact.html">Inquiries</a></li>
+	</ul>
+	<button class="hamburger" onclick="toggleMenu()">Menu</button>
+</div>
+
+<marquee scrollamount="5">Weekend Bake Sale - 14th September &nbsp;&nbsp;|&nbsp;&nbsp; New Cloud Cheesecake Flavours Just Dropped &nbsp;&nbsp;|&nbsp;&nbsp; DM to Preorder Your Box</marquee>
+
+<div class="section">
+	<h2 class="section-title">Product Showcase</h2>
+	<p class="section-sub">Here's what's usually on the menu. Use the buttons below to filter by category.</p>
+
+	<div style="text-align:center; margin-bottom:30px;">
+		<button class="filter-btn active" onclick="filterProducts('all')">All</button>
+		<button class="filter-btn" onclick="filterProducts('banana bread')">banana bread</button>
+		<button class="filter-btn" onclick="filterProducts('goodies')">goodies</button>
+		<button class="filter-btn" onclick="filterProducts('pastries')">Pastries</button>
+	</div>
+
+	<div class="grid">
+		<div class="card" data-cat="banana bread">
+			<img src="images/banana%20bread%201.jpg" alt="banana bread">
+			<div class="card-body">
+				<h3>banana bread</h3>
+				<p>soft classic banana bread.</p>
+				<span class="price">3500</span>
+			</div>
+		</div>
+		<div class="card" data-cat="banana bread">
+			<img src="images/banana%20bread%202.jpg" alt="even more banana bread">
+			<div class="card-body">
+				<h3>dark chocolate banana bread</h3>
+				<p>Rich chocolate banana bread, made for actual chocolate lovers.</p>
+				<span class="price">N4,500</span>
+			</div>
+		</div>
+		<div class="card" data-cat="goodies">
+			<img src="images/brownies.jpg" alt="brownies">
+			<div class="card-body">
+				<h3>Chunky Choco brownies</h3>
+				<p>Thick, gooey in the middle, sold in packs of 3.</p>
+				<span class="price">N5,000</span>
+			</div>
+		</div>
+		<div class="card" data-cat="goodies">
+			<img src="images/chocolate%20cake.jpg" alt="cake">
+			<div class="card-body">
+				<h3>chocolate cake</h3>
+				<p>double layer chcoclate cake slices.</p>
+				<span class="price">N4,000</span>
+			</div>
+		</div>
+		<div class="card" data-cat="pastries">
+			<img src="images/muffins.jpg" alt="muffins">
+			<div class="card-body">
+				<h3>muffins</h3>
+				<p>pink pineapple muffins, tropical taste, sold in packs of 4.</p>
+				<span class="price">N5,000</span>
+			</div>
+		</div>
+		<div class="card" data-cat="pastries">
+			<img src="images/bread%20rolls.jpg" alt="bread rolls">
+			<div class="card-body">
+				<h3>bread rolls</h3>
+				<p>Soft rolls with nutella filling, sold warm on weekends.</p>
+				<span class="price">N1,500</span>
+			</div>
+		</div>
+	</div>
+</div>
+
+<footer>
+	<a href="index.html">Home</a>
+	<a href="products.html">Products</a>
+	<a href="trustees.html">Lead Baker</a>
+	<a href="events.html">Events</a>
+	<a href="contact.html">Inquiries</a>
+	<a href="dom-structure.html">Site Structure</a>
+	<p>&copy; <span id="year"></span> Kumo Crumbs. Marvellous King.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

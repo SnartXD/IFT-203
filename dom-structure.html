@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kumo Crumbs - Site and DOM Structure</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+	<a href="index.html" class="logo">Kumo Crumbs</a>
+	<ul class="nav-links" id="navLinks">
+		<li><a href="index.html">Home</a></li>
+		<li><a href="products.html">Products</a></li>
+		<li><a href="trustees.html">Lead Baker</a></li>
+		<li><a href="events.html">Events</a></li>
+		<li><a href="contact.html">Inquiries</a></li>
+	</ul>
+	<button class="hamburger" onclick="toggleMenu()">Menu</button>
+</div>
+
+<marquee scrollamount="5">Weekend Bake Sale - 14th September &nbsp;&nbsp;|&nbsp;&nbsp; New Cloud Cheesecake Flavours Just Dropped &nbsp;&nbsp;|&nbsp;&nbsp; DM to Preorder Your Box</marquee>
+
+<div class="section">
+	<h2 class="section-title">DOM Structure</h2>
+	<p class="section-sub">All 6 pages use the same header, marquee and footer, so they all build the same DOM tree. Only the stuff inside the middle section changes per page. Here's roughly what it looks like:</p>
+
+	<div class="dom-tree">
+		<span class="tag">&lt;html&gt;</span>
+		<ul>
+			<li><span class="tag">&lt;head&gt;</span>
+				<ul>
+					<li><span class="tag2">&lt;title&gt;</span></li>
+					<li><span class="tag2">&lt;link rel="stylesheet" href="css/style.css"&gt;</span></li>
+				</ul>
+			</li>
+			<li><span class="tag">&lt;body&gt;</span>
+				<ul>
+					<li><span class="tag2">&lt;div class="navbar"&gt;</span> - logo, nav links, hamburger button</li>
+					<li><span class="tag2">&lt;marquee&gt;</span></li>
+					<li>what's on that page (hero, product cards, the baker profile, events list, etc...)</li>
+					<li><span class="tag2">&lt;footer&gt;</span> - links + copyright</li>
+					<li><span class="tag2">&lt;script src="js/script.js"&gt;</span></li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+
+	<p class="section-sub" style="margin-top:30px;">
+		script.js grabs stuff off this tree using document.getElementById and getElementsByClassName - the hamburger button, the filter buttons on the products page, the lead baker card, the countdown numbers, the form inputs. Once it has the element it just changes something about it, like toggling a class, hiding/showing a div, or swapping the text inside. That's the DOM part basically - the tree already exists from the HTML, JS just pokes at it after the page loads.
+	</p>
+</div>
+
+<div class="section" style="background-color:#eaf7fd;">
+	<h2 class="section-title">Pages</h2>
+	<ul>
+		<li>index.html - home page</li>
+		<li>products.html - product list, has the category filter buttons</li>
+		<li>trustees.html - lead baker profile, click card for bio</li>
+		<li>events.html - events + the countdown</li>
+		<li>contact.html - order form + IG/TikTok links</li>
+		<li>dom-structure.html - this page</li>
+	</ul>
+</div>
+
+<footer>
+	<a href="index.html">Home</a>
+	<a href="products.html">Products</a>
+	<a href="trustees.html">Lead Baker</a>
+	<a href="events.html">Events</a>
+	<a href="contact.html">Inquiries</a>
+	<a href="dom-structure.html">Site Structure</a>
+	<p>&copy; <span id="year"></span> Kumo Crumbs. Marvellous king.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
